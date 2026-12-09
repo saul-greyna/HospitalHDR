@@ -222,19 +222,15 @@ DB_PORT=3306
 DB_DATABASE=u932571146_HospitalDR
 DB_USERNAME=root
 DB_PASSWORD=root
+DB_ROOT_PASSWORD=root
 ```
 
 ```bash
-# 3. Levantar contenedores (construye la imagen, instala dependencias y arranca Laravel + Vite)
+# 3. Levantar contenedores (construye la imagen e instala dependencias).
+# El entrypoint genera APP_KEY y ejecuta las migraciones automáticamente.
 docker compose up -d --build
 
-# 4. Generar APP_KEY (obligatorio; sin esto Laravel responde 500)
-docker compose exec app php artisan key:generate
-
-# 5. Ejecutar migraciones
-docker compose exec app php artisan migrate
-
-# 6. (Opcional) Cargar datos de ejemplo
+# 4. (Opcional) Cargar datos de ejemplo
 # docker compose exec app php artisan db:seed
 ```
 
