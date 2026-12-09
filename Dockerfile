@@ -20,6 +20,9 @@ RUN mkdir -p /var/www/node_modules && chown -R www-data:www-data /var/www
 
 RUN git config --global --add safe.directory /var/www
 
+COPY docker/entrypoint.sh /usr/local/bin/entrypoint
+RUN chmod +x /usr/local/bin/entrypoint
+
 # Dev sobre bind mount Windows: Docker Desktop muestra los archivos como
 # owned by root dentro del contenedor. www-data no puede hacer touch() (EPERM
 # en BladeCompiler al actualizar mtime). Como root funciona. No usar esta
@@ -27,3 +30,5 @@ RUN git config --global --add safe.directory /var/www
 # USER www-data
 
 EXPOSE 8000 5173
+
+ENTRYPOINT ["entrypoint"]
