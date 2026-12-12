@@ -1,7 +1,7 @@
 <template>
     <section class="py-3 md:py-0 md:my-14 rounded-2xl bg-plata-100">
         <SectionHeader
-            class="md:py-11"
+            class="md:py-6"
             eyebrow="Directorio del Hospital"
             title="Directorio de médicos"
             level="h1"
@@ -54,9 +54,9 @@
         <ul class="grid grid-cols-1 gap-4 py-4 md:py-8 md:grid-cols-4 place-items-center">
             <li v-for="(doctor, index) in doctoresFiltrados" :key="doctor.id" class="text-left">
                 <RouterLink :to="{ name: 'detalle', params: { slug: doctor.slug } }">
-                    <figure class="place-items-center">
+                    <figure class="transition cursor-pointer place-items-center bg-linear-to-t from-azul-400 via-azul-500 to-azul-400 rounded-2xl hover:scale-105">
                         <img :src="doctor.imagen" :alt="`${doctor.gradoPrefijo} ${doctor.nombre} ${doctor.apellido}`"
-                            class="transition cursor-pointer rounded-2xl hover:scale-105" width="288" height="370"
+                            class="rounded-2xl" width="288" height="370"
                             :loading="index < 4 ? 'eager' : 'lazy'"
                             :fetchpriority="index < 4 ? 'high' : undefined"
                             decoding="async">
