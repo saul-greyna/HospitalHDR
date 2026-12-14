@@ -545,54 +545,6 @@
   },
   {
     "id": 35,
-    "grado": "Licenciatura",
-    "gradoPrefijo": "Lic.",
-    "nombre": "Edna",
-    "apellido": "Hernández Sánchez",
-    "alias": "Edna Hernández",
-    "slug": "edna-hernandez-sanchez",
-    "especialidad": "Fisioterapia",
-    "especialidadCategoria": "Rehabilitación",
-    "consultorio": "143",
-    "cedula": "2526678",
-    "horario": "Lun – Vie: 8:00 – 14:00",
-    "imagen": "/images/directorio/lic-edna-hernandez-sanchez.webp",
-    "imagenPerfil": "/images/directorio/perfil/perfil-lic-edna-hernandez-sanchez.webp"
-  },
-  {
-    "id": 36,
-    "grado": "Licenciatura",
-    "gradoPrefijo": "Lic.",
-    "nombre": "Fátima Teresa",
-    "apellido": "De La O García",
-    "alias": "Fátima De La O",
-    "slug": "fatima-teresa-de-la-o-garcia",
-    "especialidad": "Fisioterapia",
-    "especialidadCategoria": "Rehabilitación",
-    "consultorio": "143",
-    "cedula": "2627789",
-    "horario": "Mar – Sáb: 9:00 – 14:00",
-    "imagen": "/images/directorio/lic-fatima-teresa-de-la-o-garcia.webp",
-    "imagenPerfil": "/images/directorio/perfil/perfil-lic-fatima-teresa-de-la-o-garcia.webp"
-  },
-  {
-    "id": 37,
-    "grado": "Licenciatura",
-    "gradoPrefijo": "Lic.",
-    "nombre": "Israel",
-    "apellido": "Rentería Troncoso",
-    "alias": "Israel Rentería",
-    "slug": "israel-renteria-troncoso",
-    "especialidad": "Fisioterapia",
-    "especialidadCategoria": "Rehabilitación",
-    "consultorio": "143",
-    "cedula": "2728890",
-    "horario": "Lun – Vie: 10:00 – 15:00",
-    "imagen": "/images/directorio/lic-israel-renteria-troncoso.webp",
-    "imagenPerfil": "/images/directorio/perfil/perfil-lic-israel-renteria-troncoso.webp"
-  },
-  {
-    "id": 38,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Jesús",
@@ -608,7 +560,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
   },
   {
-    "id": 39,
+    "id": 36,
     "grado": "Doctora",
     "gradoPrefijo": "Dra.",
     "nombre": "Claudia Carolina",
@@ -624,7 +576,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-dra-claudia-carolina-castellanos-cervantes.webp"
   },
   {
-    "id": 40,
+    "id": 37,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Juan",
@@ -640,7 +592,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
   },
   {
-    "id": 41,
+    "id": 38,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Israel",
@@ -656,7 +608,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
   },
   {
-    "id": 42,
+    "id": 39,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Javier",
@@ -672,7 +624,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
   },
   {
-    "id": 43,
+    "id": 40,
     "grado": "Doctora",
     "gradoPrefijo": "Dra.",
     "nombre": "Alejandra",
@@ -688,7 +640,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
   },
   {
-    "id": 44,
+    "id": 41,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Jairo",
@@ -704,7 +656,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
   },
   {
-    "id": 45,
+    "id": 42,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Asael",
@@ -720,23 +672,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-dr-asael-palafox-cazarez.webp"
   },
   {
-    "id": 46,
-    "grado": "Licenciatura",
-    "gradoPrefijo": "Lic.",
-    "nombre": "María Fernanda",
-    "apellido": "Guerrero Monjaraz",
-    "alias": "María Guerrero",
-    "slug": "maria-fernanda-guerrero-monjaraz",
-    "especialidad": "Fisioterapia",
-    "especialidadCategoria": "Rehabilitación",
-    "consultorio": "143",
-    "cedula": "3637789",
-    "horario": "Lun – Vie: 8:00 – 14:00",
-    "imagen": "/images/directorio/lic-maria-fernanda-guerrero-monjaraz.webp",
-    "imagenPerfil": "/images/directorio/perfil/perfil-lic-maria-fernanda-guerrero-monjaraz.webp"
-  },
-  {
-    "id": 47,
+    "id": 43,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Juan Ángel",
@@ -752,7 +688,7 @@
     "imagenPerfil": "/images/directorio/perfil/perfil-dr-juan-angel-cibrian-delgado.webp"
   },
   {
-    "id": 48,
+    "id": 44,
     "grado": "Doctor",
     "gradoPrefijo": "Dr.",
     "nombre": "Juan Carlos",
@@ -766,6 +702,70 @@
     "horario": "Mar – Sáb: 9:00 – 14:00",
     "imagen": "/images/directorio/174x224.webp",
     "imagenPerfil": "/images/directorio/perfil/perfil-174x224.webp"
+  },
+  {
+    "id": 45,
+    "grado": "Licenciatura",
+    "gradoPrefijo": "Lic.",
+    "nombre": "Edna",
+    "apellido": "Hernández Sánchez",
+    "alias": "Edna Hernández",
+    "slug": "edna-hernandez-sanchez",
+    "especialidad": "Fisioterapia",
+    "especialidadCategoria": "Rehabilitación",
+    "consultorio": "143",
+    "cedula": "2526678",
+    "horario": "Lun – Vie: 8:00 – 14:00",
+    "imagen": "/images/directorio/lic-edna-hernandez-sanchez.webp",
+    "imagenPerfil": "/images/directorio/perfil/perfil-lic-edna-hernandez-sanchez.webp"
+  },
+  {
+    "id": 46,
+    "grado": "Licenciatura",
+    "gradoPrefijo": "Lic.",
+    "nombre": "Fátima Teresa",
+    "apellido": "De La O García",
+    "alias": "Fátima De La O",
+    "slug": "fatima-teresa-de-la-o-garcia",
+    "especialidad": "Fisioterapia",
+    "especialidadCategoria": "Rehabilitación",
+    "consultorio": "143",
+    "cedula": "2627789",
+    "horario": "Mar – Sáb: 9:00 – 14:00",
+    "imagen": "/images/directorio/lic-fatima-teresa-de-la-o-garcia.webp",
+    "imagenPerfil": "/images/directorio/perfil/perfil-lic-fatima-teresa-de-la-o-garcia.webp"
+  },
+  {
+    "id": 47,
+    "grado": "Licenciatura",
+    "gradoPrefijo": "Lic.",
+    "nombre": "Israel",
+    "apellido": "Rentería Troncoso",
+    "alias": "Israel Rentería",
+    "slug": "israel-renteria-troncoso",
+    "especialidad": "Fisioterapia",
+    "especialidadCategoria": "Rehabilitación",
+    "consultorio": "143",
+    "cedula": "2728890",
+    "horario": "Lun – Vie: 10:00 – 15:00",
+    "imagen": "/images/directorio/lic-israel-renteria-troncoso.webp",
+    "imagenPerfil": "/images/directorio/perfil/perfil-lic-israel-renteria-troncoso.webp"
+  },
+  {
+    "id": 48,
+    "grado": "Licenciatura",
+    "gradoPrefijo": "Lic.",
+    "nombre": "María Fernanda",
+    "apellido": "Guerrero Monjaraz",
+    "alias": "María Guerrero",
+    "slug": "maria-fernanda-guerrero-monjaraz",
+    "especialidad": "Fisioterapia",
+    "especialidadCategoria": "Rehabilitación",
+    "consultorio": "143",
+    "cedula": "3637789",
+    "horario": "Lun – Vie: 8:00 – 14:00",
+    "imagen": "/images/directorio/lic-maria-fernanda-guerrero-monjaraz.webp",
+    "imagenPerfil": "/images/directorio/perfil/perfil-lic-maria-fernanda-guerrero-monjaraz.webp"
   },
   {
     "id": 49,
