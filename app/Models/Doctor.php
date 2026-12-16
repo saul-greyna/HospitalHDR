@@ -18,11 +18,16 @@ class Doctor extends Model
         'alias',
         'profesion',
         'consultorio',
-        'cedula',
-        'horario',
+        'area',
+        'costo_consulta',
+        'telefono',
         'imagen',
         'imagen_perfil',
         'especialidad_id',
+    ];
+
+    protected $casts = [
+        'costo_consulta' => 'decimal:2',
     ];
 
     public function especialidad(): BelongsTo
