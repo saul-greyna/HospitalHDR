@@ -125,30 +125,30 @@ function volver() {
             <ul class="grid w-full grid-cols-1 grid-rows-4 gap-4 mt-2 md:grid-cols-4 md:grid-rows-1">
                 <li
                     class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
-                    <span class="text-base font-bold text-black md:text-lg">Horario</span>
+                    <span class="text-base font-bold text-black md:text-lg">Área</span>
                     <p class="text-lg font-medium text-zinc-500 md:text-xl">
-                        {{ doctorActual.horario ?? 'Por definir' }}
-                    </p>
-                </li>
-                <li
-                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
-                    <span class="text-base font-bold text-black md:text-lg">Cédula</span>
-                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
-                        {{ doctorActual.cedula ?? 'No disponible' }}
-                    </p>
-                </li>
-                <li
-                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
-                    <span class="text-base font-bold text-black md:text-lg">Área médica</span>
-                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
-                        {{ doctorActual.especialidadCategoria }}
+                        {{ doctorActual.area ?? 'No disponible' }}
                     </p>
                 </li>
                 <li
                     class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
                     <span class="text-base font-bold text-black md:text-lg">Consultorio</span>
                     <p class="text-lg font-medium text-zinc-500 md:text-xl">
-                        {{ doctorActual.consultorio }}
+                        {{ doctorActual.consultorio || 'No disponible' }}
+                    </p>
+                </li>
+                <li
+                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
+                    <span class="text-base font-bold text-black md:text-lg">Costo de consulta</span>
+                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
+                        {{ doctorActual.costoConsulta != null ? ('$' + doctorActual.costoConsulta) : 'No disponible' }}
+                    </p>
+                </li>
+                <li
+                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
+                    <span class="text-base font-bold text-black md:text-lg">Teléfono</span>
+                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
+                        {{ doctorActual.telefono || 'No disponible' }}
                     </p>
                 </li>
             </ul>
