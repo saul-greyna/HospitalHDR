@@ -1,0 +1,27 @@
+[
+  {
+    "nombre": "Dra. Karina Jimenez Sanchez",
+    "especialidad": "Medico Cirujano",
+    "consultorioRef": "1"
+  },
+  {
+    "nombre": "Dra. Cecilia Esmeralda Solano Sanchez",
+    "especialidad": "Medico Cirujano",
+    "consultorioRef": "2"
+  },
+  {
+    "nombre": "Dra. Diana Itzel Martinez Suarez",
+    "especialidad": "Medico Cirujano",
+    "consultorioRef": "3"
+  },
+  {
+    "nombre": "Dr. Adrian Garcia Reveles",
+    "especialidad": "Medico Cirujano",
+    "consultorioRef": "4"
+  },
+  {
+    "nombre": "Dr. Martin Leonardo Frias Fonseca",
+    "especialidad": "Medico Cirujano",
+    "consultorioRef": "5"
+  }
+]
