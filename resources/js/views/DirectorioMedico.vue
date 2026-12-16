@@ -55,7 +55,7 @@
             <li v-for="(doctor, index) in doctoresFiltrados" :key="doctor.id" class="text-left">
                 <RouterLink :to="{ name: 'detalle', params: { slug: doctor.slug } }">
                     <figure class="transition cursor-pointer place-items-center bg-linear-to-t from-azul-400 via-azul-500 to-azul-400 rounded-2xl hover:scale-105">
-                        <img :src="doctor.imagen" :alt="`${doctor.gradoPrefijo} ${doctor.nombre} ${doctor.apellido}`"
+                        <img :src="doctor.imagen" :alt="`${doctor.gradoPrefijo || ''} ${doctor.nombre || ''} ${doctor.apellido || ''}`"
                             class="rounded-2xl" width="288" height="370"
                             :loading="index < 4 ? 'eager' : 'lazy'"
                             :fetchpriority="index < 4 ? 'high' : undefined"
@@ -64,27 +64,49 @@
                 </RouterLink>
                 <div class="max-w-72 md:w-full">
                     <h2 class="my-2 text-xl font-semibold md:text-2xl">
-                        {{ doctor.gradoPrefijo }} {{ doctor.alias }}
+                        {{ doctor.gradoPrefijo }} {{ doctor.alias || (doctor.nombre + ' ' + (doctor.apellido || '')) }}
                     </h2>
                     <p class="text-sm md:text-base">
                         {{ doctor.especialidad }}
                     </p>
                     <span>
-                        Consultorio {{ doctor.consultorio }}
+                        Consultorio {{ doctor.consultorio || 'No disponible' }}
                     </span>
                 </div>
             </li>
         </ul>
+
+        <div class="mx-2 mt-8 mb-4 md:mx-17">
+            <SectionHeader
+                class="md:py-4"
+                eyebrow="Atención continua"
+                title="Médicos de guardia"
+                level="h2"
+                size="md"
+                align="left"
+                eyebrow-color="text-plata-600"
+                title-color="text-azul-600"
+            />
+            <p class="mb-4 text-sm text-plata-700">Sección independiente del directorio general.</p>
+            <ul class="grid grid-cols-1 gap-4 py-4 md:grid-cols-2 lg:grid-cols-3">
+                <li v-for="g in medicosGuardia" :key="g.nombre" class="p-4 rounded-2xl bg-white shadow-sm border border-plata-200">
+                    <h3 class="text-lg font-semibold text-azul-600">{{ g.nombre }}</h3>
+                    <p class="text-sm text-plata-700">{{ g.especialidad }}</p>
+                    <p v-if="g.consultorioRef" class="text-sm text-plata-600">Referencia consultorio: {{ String(g.consultorioRef).replace('.0','') }}</p>
+                </li>
+            </ul>
+        </div>
     </section>
 </template>
 
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { doctores } from '../data/doctores.js'
+import medicosGuardia from '../data/medicos-guardia.json'
 import { setSlugsFiltrados } from '../data/directorioState.js'
 import SectionHeader from '../components/SectionHeader.vue'
 
-const consultorios = [...new Set(doctores.map(d => d.consultorio))].sort()
+const consultorios = [...new Set(doctores.map(d => d.consultorio).filter(Boolean))].sort()
 
 const hayFiltrosActivos = computed(() => {
     return (
@@ -138,10 +160,10 @@ const doctoresFiltrados = computed(() => {
 
         const nombre =
             !filtros.value.nombre ||
-            `${doctor.gradoPrefijo} ${doctor.nombre} ${doctor.apellido}`
+            `${doctor.gradoPrefijo || ''} ${doctor.nombre || ''} ${doctor.apellido || ''}`
                 .toLowerCase()
                 .includes(filtros.value.nombre.toLowerCase()) ||
-            doctor.alias
+            (doctor.alias || '')
                 .toLowerCase()
                 .includes(filtros.value.nombre.toLowerCase())
 
