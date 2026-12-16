@@ -129,14 +129,6 @@ class SchemaGraph
             $node['jobTitle'] = $especialidad;
         }
 
-        if ($doctor->cedula) {
-            $node['identifier'] = [
-                '@type' => 'PropertyValue',
-                'name' => 'Cédula profesional',
-                'value' => $doctor->cedula,
-            ];
-        }
-
         return $node;
     }
 
