@@ -5,7 +5,6 @@ import { doctores } from '../data/doctores.js'
 import { directorioState } from '../data/directorioState.js'
 import { doctorMeta } from '../data/seoMeta.js'
 import { setMetaOverrides, clearMetaOverrides } from '../composables/useSeo.js'
-import SectionHeader from '../components/SectionHeader.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -68,7 +67,7 @@ function volver() {
                     </svg>
                 </button>
                 <button @click="volver"
-                    class="flex items-center justify-center text-black transition rounded-full md:h-16 md:w-16 bg-cyan-300 hover:scale-105"
+                    class="flex items-center justify-center text-black transition rounded-full md:h-16 md:w-16 bg-azul-300 hover:scale-105"
                     aria-label="Volver al listado">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 p-1 md:p-0" fill="none" viewBox="0 0 24 24"
                         stroke="currentColor">
@@ -94,8 +93,8 @@ function volver() {
         </figure>
         <article class="flex flex-col items-start justify-center py-4 space-y-4">
             <ul class="flex gap-8">
-                <li class="flex items-center justify-center h-22 w-22 shrink-0 rounded-3xl bg-cyan-100">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-11 h-11 text-cyan-500" fill="currentColor"
+                <li class="flex items-center justify-center h-22 w-22 shrink-0 rounded-3xl bg-azul-100">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-11 h-11 text-azul-500" fill="currentColor"
                         viewBox="0 0 16 16">
                         <path
                             d="M6 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5 6s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zM11 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 0 1h-4a.5.5 0 0 1-.5-.5m.5 2.5a.5.5 0 0 0 0 1h4a.5.5 0 0 0 0-1zm2 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1zm0 3a.5.5 0 0 0 0 1h2a.5.5 0 0 0 0-1z" />
@@ -103,14 +102,14 @@ function volver() {
                 </li>
                 <li class="flex flex-col items-start justify-center">
                     <span class="text-lg font-bold text-black">{{ doctorActual.grado }}</span>
-                    <h1 class="text-xl font-medium md:text-3xl text-zinc-500">
+                    <h1 class="text-xl font-medium md:text-3xl text-plata-500">
                         {{ doctorActual.nombre }} {{ doctorActual.apellido }}
                     </h1>
                 </li>
             </ul>
             <ul class="flex gap-8">
-                <li class="flex items-center justify-center h-22 w-22 shrink-0 rounded-3xl bg-cyan-100">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-11 h-11 text-cyan-500"
+                <li class="flex items-center justify-center h-22 w-22 shrink-0 rounded-3xl bg-azul-100">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-11 h-11 text-azul-500"
                         viewBox="0 0 16 16">
                         <path
                             d="M9 5a3 3 0 1 1-6 0 3 3 0 0 1 6 0m-9 8c0 1 1 1 1 1h10s1 0 1-1-1-4-6-4-6 3-6 4m13.5-8.09c1.387-1.425 4.855 1.07 0 4.277-4.854-3.207-1.387-5.702 0-4.276Z" />
@@ -118,50 +117,50 @@ function volver() {
                 </li>
                 <li class="flex flex-col items-start justify-center">
                     <span class="text-lg font-bold text-black">Especialidad</span>
-                    <h2 class="text-xl font-medium md:text-3xl text-zinc-500">{{ doctorActual.especialidad }}</h2>
+                    <h2 class="text-xl font-medium md:text-3xl text-plata-500">{{ doctorActual.especialidad }}</h2>
                 </li>
             </ul>
-            <div class="w-full border-t border-zinc-200"></div>
+            <div class="w-full border-t border-plata-300"></div>
             <ul class="grid w-full grid-cols-1 grid-rows-4 gap-4 mt-2 md:grid-cols-4 md:grid-rows-1">
                 <li
-                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
+                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-azul-300 via-azul-400 to-azul-300 md:bg-linear-to-b md:from-white md:via-azul-300 md:to-azul-400">
                     <span class="text-base font-bold text-black md:text-lg">Área</span>
-                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
+                    <p class="text-lg font-medium text-plata-500 md:text-xl">
                         {{ doctorActual.area ?? 'No disponible' }}
                     </p>
                 </li>
                 <li
-                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
+                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-azul-300 via-azul-400 to-azul-300 md:bg-linear-to-b md:from-white md:via-azul-300 md:to-azul-400">
                     <span class="text-base font-bold text-black md:text-lg">Consultorio</span>
-                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
+                    <p class="text-lg font-medium text-plata-500 md:text-xl">
                         {{ doctorActual.consultorio || 'No disponible' }}
                     </p>
                 </li>
                 <li
-                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
+                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-azul-300 via-azul-400 to-azul-300 md:bg-linear-to-b md:from-white md:via-azul-300 md:to-azul-400">
                     <span class="text-base font-bold text-black md:text-lg">Costo de consulta</span>
-                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
+                    <p class="text-lg font-medium text-plata-500 md:text-xl">
                         {{ doctorActual.costoConsulta != null ? ('$' + doctorActual.costoConsulta) : 'No disponible' }}
                     </p>
                 </li>
                 <li
-                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300 md:bg-linear-to-b md:from-white md:via-cyan-300 md:to-cyan-400">
+                    class="flex flex-col justify-center p-4 rounded-3xl min-h-32 bg-linear-to-r from-azul-300 via-azul-400 to-azul-300 md:bg-linear-to-b md:from-white md:via-azul-300 md:to-azul-400">
                     <span class="text-base font-bold text-black md:text-lg">Teléfono</span>
-                    <p class="text-lg font-medium text-zinc-500 md:text-xl">
+                    <p class="text-lg font-medium text-plata-500 md:text-xl">
                         {{ doctorActual.telefono || 'No disponible' }}
                     </p>
                 </li>
             </ul>
             <a href="tel:+524777141973"
-                class="grid w-full h-20 cursor-pointer hover:border-2 hover:border-cyan-500 rounded-3xl place-content-center md:bg-linear-to-t md:from-white md:via-cyan-300 md:to-cyan-400 bg-linear-to-r from-cyan-300 via-cyan-400 to-cyan-300">
-                <span class="text-lg font-medium text-center md:text-xl text-zinc-500">Agenda una cita</span>
+                class="grid w-full h-20 cursor-pointer hover:border-2 hover:border-azul-500 rounded-3xl place-content-center md:bg-linear-to-t md:from-white md:via-azul-300 md:to-azul-400 bg-linear-to-r from-azul-300 via-azul-400 to-azul-300">
+                <span class="text-lg font-medium text-center md:text-xl text-plata-500">Agenda una cita</span>
             </a>
         </article>
     </section>
     <div v-else class="flex flex-col items-center justify-center gap-4 py-20">
-        <p class="text-xl text-gray-500">Médico no encontrado.</p>
+        <p class="text-xl text-plata-500">Médico no encontrado.</p>
         <RouterLink to="/directorio-medico"
-            class="px-6 py-3 text-sm font-semibold text-white transition-colors bg-blue-600 rounded-lg hover:bg-blue-700">
+            class="px-6 py-3 text-sm font-semibold text-white transition-colors rounded-lg bg-azul-600 hover:bg-azul-700">
             Volver al directorio
         </RouterLink>
     </div>
