@@ -28,16 +28,9 @@ const slides = [
 </script>
 <template>
     <section class="grid grid-cols-1 py-3 md:grid-cols-2 md:py-6 place-content-center place-items-center">
-        <SectionHeader
-            class="md:col-span-2 w-full"
-            eyebrow="Lucía del Hospital Dr. Raúl Hernández"
-            title="Farmacia Lucía"
-            level="h1"
-            size="lg"
-            align="center"
-            eyebrow-color="text-plata-600"
-            title-color="text-azul-600"
-        />
+        <SectionHeader class="w-full md:col-span-2" eyebrow="Lucía del Hospital Dr. Raúl Hernández"
+            title="Farmacia Lucía" level="h1" size="lg" align="center" eyebrow-color="text-plata-600"
+            title-color="text-azul-600" />
         <article class="my-2 space-y-4 md:py-24 md:row-start-2 place-content-center place-items-center md:my-0">
             <p class="text-base md:text-lg text-plata-900">
                 La <strong>Farmacia Lucía del Hospital Dr. Raúl Hernández</strong> forma parte de los servicios que
@@ -67,15 +60,8 @@ const slides = [
                 fetchpriority="high" decoding="async" loading="eager">
         </figure>
     </section>
-        <ImageCarousel
-        :slides="slides"
-        eyebrow="Medicamentos y promociones de la Farmacia Lucía"
-        heading="Medicamentos disponibles en Farmacia Lucía"
-        region-label="Medicamentos disponibles en Farmacia Lucía"
-        previous-label="Medicamento anterior"
-        next-label="Siguiente medicamento"
-        sidebar-class="justify-center md:h-5/6 md:gap-8"
-        item-width-class="md:w-100"
-        image-class=""
-    />
+    <ImageCarousel :slides="slides" eyebrow="Medicamentos y promociones de la Farmacia Lucía"
+        heading="Medicamentos disponibles en Farmacia Lucía" region-label="Medicamentos disponibles en Farmacia Lucía"
+        previous-label="Medicamento anterior" next-label="Siguiente medicamento"
+        sidebar-class="justify-center md:h-5/6 md:gap-8" item-width-class="md:w-100" image-class="" />
 </template>
